@@ -1,0 +1,12 @@
+{
+  "name": "adobe-tag-auditor-skill",
+  "version": "1.0.0",
+  "description": "Deterministic MarTech, Adobe Analytics, AEP Web SDK, and TMS inspector for Bodhi agents",
+  "type": "module",
+  "scripts": {
+    "audit": "node scripts/audit.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
