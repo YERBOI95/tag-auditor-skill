@@ -11,4 +11,4 @@ Use this skill whenever you need to inspect a website's analytics, tag managemen
 1. **DO NOT write a new crawler or scraper script.** Always execute the bundled script at `scripts/audit.mjs`.
 2. Run the audit against the target URL using:
    ```bash
-   node scripts/audit.mjs "<TARGET_URL>"
+   node scripts/audit.mjs "<TARGET_URL>" --browser
